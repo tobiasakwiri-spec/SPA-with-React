@@ -1,0 +1,24 @@
+{
+  "projects": [
+    {
+      "id": "1",
+      "title": "Project 1",
+      "description": "This is the first project"
+    },
+    {
+      "id": "2",
+      "title": "Project 2",
+      "description": "This is the second project"
+    },
+    {
+      "id": "3",
+      "title": "Project 3",
+      "description": "This is the third project"
+    },
+    {
+      "title": "Calculator",
+      "description": "Scientific calculator",
+      "id": "2gTrRdGCuck"
+    }
+  ]
+}
