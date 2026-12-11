@@ -9,8 +9,8 @@ A responsive React Single Page Application (SPA) built with Vite to display, sea
 - **Automated Testing:** Includes unit and integration tests configured with Vitest and React Testing Library ('App.test.jsx').
 
 ## Live Demo
-- **Frontend (Vercel): http://spa-with-react-theta.vercel.app
-- **Backend API (Render): http://spa-with-react.onrender.com/projects
+- **Frontend (Vercel): https://spa-with-react-theta.vercel.app
+- **Backend API (Render): https://spa-with-react.onrender.com/projects
 
 ## Tech Stack
 - **Frontend:** React, Vite, CSS3
