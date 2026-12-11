@@ -5,7 +5,7 @@ import ProjectList from './components/ProjectList';
 import SearchBar from './components/SearchBar';
 import './App.css'
 
-const API_URL = 'http://localhost:3001/projects';
+const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:3001/projects';
 
 export default function App() {
   const [projects, setProjects] = useState([]);
