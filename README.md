@@ -26,7 +26,7 @@ A responsive React Single Page Application (SPA) built with Vite to display, sea
 ### Installation
 1. Clone the repository:
    '''bash
-   git clone <https://github.com/tobiasakwiri-spec/SPA-with-React.git>
+   git clone https://github.com/tobiasakwiri-spec/SPA-with-React.git
    cd SPA-with-React
    '''
 
