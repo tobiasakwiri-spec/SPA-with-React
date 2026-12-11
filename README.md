@@ -8,6 +8,10 @@ A responsive React Single Page Application (SPA) built with Vite to display, sea
 - **Live Search Filtering:** Allows users to dynamically filter displayed projects by title or description in real time ('searchBar').
 - **Automated Testing:** Includes unit and integration tests configured with Vitest and React Testing Library ('App.test.jsx').
 
+## Live Demo
+- **Frontend (Vercel): http://spa-with-react-theta.vercel.app
+- **Backend API (Render): http://spa-with-react.onrender.com/projects
+
 ## Tech Stack
 - **Frontend:** React, Vite, CSS3
 - **Mmock Backend:** JSON Server ('db.json')
